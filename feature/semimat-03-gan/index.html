@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIのラック1台に、銅が最大200キロ？――電気を800Vで送るデータセンターと、GaN（窒化ガリウム）の役割（次世代の半導体材料）｜NasdaqWhy</title>
+<meta name="description" content="AIのデータセンターで、電気の送り方が変わろうとしています。NVIDIAは、今の54Vの方式のままだと、1メガワットのラック1台に、最大200キロの銅が必要になると説明しています。そこで進めているのが">
+<meta property="og:title" content="AIのラック1台に、銅が最大200キロ？――電気を800Vで送るデータセンターと、GaN（窒化ガリウム）の役割（次世代の半導体材料）｜NasdaqWhy">
+<meta property="og:description" content="AIのデータセンターで、電気の送り方が変わろうとしています。NVIDIAは、今の54Vの方式のままだと、1メガワットのラック1台に、最大200キロの銅が必要になると説明しています。そこで進めているのが">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="NasdaqWhy">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://nasdaqwhy.github.io/feature/semimat-03-gan/">
+<link rel="canonical" href="https://nasdaqwhy.github.io/feature/semimat-03-gan/">
+<meta property="og:image" content="https://nasdaqwhy.github.io/feature/semimat-03-gan/map.png">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../../">Nasdaq<b>Why</b></a>
+<span class="tagline">米国株は、なぜ動いた？ 毎朝の日本語解説</span>
+</div></header>
+<main><div class="wrap">
+
+<article>
+<p class="lead">次世代の半導体材料 第3回</p>
+<h1>AIのラック1台に、銅が最大200キロ？――電気を800Vで送るデータセンターと、GaN（窒化ガリウム）の役割</h1>
+<p>AIのデータセンターで、電気の送り方が変わろうとしています。NVIDIAは、今の54Vの方式のままだと、1メガワットのラック1台に、最大200キロの銅が必要になると説明しています。そこで進めているのが、800Vの高い電圧で送る方式です。ただし、GPUは1V前後の低い電圧で動くので、途中で電圧を下げる電源が要ります。その電源を小さくする材料として注目されるのが、GaN（窒化ガリウム）です。なぜGaNなのか。だれが作っているのか。会社の資料から整理します。</p>
+<img src="map.png" alt="800Vの電気が、GPUに届くまで">
+<h2>1．なぜ800V？ 低い電圧では、銅が重すぎる</h2><p>同じ量の電力を送る時、電圧が低いほど、大きな電流が必要です。電流が大きいと、途中で熱になって失われる電気が増え、太くて重い銅も要ります。</p><p>NVIDIAは2025年5月、今の54Vの方式だと、1メガワットのラック1台に、銅の棒が最大200キロ必要になると説明しました。1ギガワットのデータセンター全体では、ラックの銅の棒だけで最大20万キロ（200トン）になる計算です。</p><p>そこで、電圧を800Vの直流に上げます。NVIDIAによると、全体の電力の効率は、今の54Vの方式より最大5%上がります。NVIDIAは2025年の発表で、800Vのデータセンターの本格的な生産を、2027年に見込んでいました。2026年8月には、既存の設備でも使える800Vの電源のラックを、その年の後半に投入する計画も示しています。どれもNVIDIAの説明で、実際の出荷の状況は確認できていません。</p><h2>2．GaNの役割は？ 電源を、約半分の大きさに</h2><p>GPUは1V前後の低い電圧で動きます。800Vの電気は、そのままでは使えません。ラックの中で、50Vなどに下げる電源が必要です。しかし、ラックの中の場所は限られています。電源が大きいと、GPUを置く場所が減ってしまいます。</p><p>GaNは、ガリウムと窒素を合わせた半導体の材料です。電気のスイッチの入り切りを、とても速くくり返せます。速いほど、変圧器などのまわりの部品を小さくできます。</p><img src="図1_電源の大きさ.png" alt="図1"><p>ロームの資料では、800Vを50Vに下げる20キロワットの電源の大きさは、SiC（炭化ケイ素）を使うと約2,550立方センチ、GaNを使うと約1,330立方センチでした。約半分です。どちらも出力は同じです。ただし、電源の回路の組み方も違うため、GaNに替えるだけで、どんな電源でも半分になるという意味ではありません。また、これはロームの見積もりで、実際の製品を比べたものではありません。</p><p>では、SiCは要らなくなるのでしょうか。そうではありません。ロームは、交流を800Vの直流に変える所にはSiC、ラックの中で電圧を下げる所にはGaNを使う組み合わせが、最も高い性能になる見込みだとしています。入口では効率が、ラックの中では小ささが、いちばん大事だからです。ロームは、ラックの中でSiCを使う設計も示しています。用途が、完全に分かれているわけではありません。</p><h2>3．だれが作る？ 中国の英諾賽科が、売上を50.6%伸ばした</h2><p>NVIDIAは、800Vの方式に協力する半導体の会社として、ドイツのインフィニオン、米国のナビタス、日本のロームやルネサス、中国の英諾賽科（イノサイエンス）などの名前を挙げています。このうちインフィニオンは2026年10月、800Vの電気を50V、12V、6Vに下げるGaNの電源で、NVIDIAとの協力を広げると発表しました。</p><p>英諾賽科は、GaNを専門にする香港の上場会社です。2026年上半期の売上は8.34億元で、前の年の同じ時期より50.6%増えました。AIとデータセンター向けのチップの出荷は、2.83倍になりました（183%増）。ただし、これは出荷の数で、データセンター向けの売上がいくらかは、確認した資料では分かりませんでした。</p><img src="図2_英諾賽科の売上.png" alt="図2"><p>もうけは、まだ出ていません。上半期の純損失は3.09億元でした。前の年の同じ時期の4.29億元から27.9%減っています。売上から作る費用を引いた割合（粗利率）は、6.8%から11.6%に上がりました。粗利率は改善しましたが、最終的な赤字が続いています。</p><h2>4．特許の争い：米国の輸入禁止は、どこまで効く？</h2><p>GaNでは、特許の争いも起きています。米国の国際貿易委員会（ITC）は2026年5月7日、英諾賽科の製品がインフィニオンの特許の一部を侵害したと認めました。英諾賽科やその関係会社などが作る、侵害にあたる半導体と、それを含む製品について、許諾のない米国への輸入を禁じ、販売などの差し止めも命じました。インフィニオンは7月7日、大統領の審査の期間が終わり、決定が維持されたと発表しました。</p><p>一方、英諾賽科は、侵害とされたのは、すでに生産と販売を終えた古い製品だけで、今の製品は米国への供給を続けられると説明しています。</p><p>ITCの最終決定の通知では、禁止の対象を古い製品だけに限るという記載は確認できませんでした。もう1件の特許については、違反は認められませんでした。今の製品がどう扱われるかは、これから確かめる必要があります。</p><h2>5．日本は？ ロームが650VのGaNを、浜松で自社生産へ</h2><p>GaNを作る場所も、変わろうとしています。TSMCの取引先の米ナビタスによると、半導体の受託生産で世界最大の台湾TSMCは、2027年7月にGaNの生産を終える意向を示しています。TSMCに生産を頼んでいた会社は、別の作り手を探すか、自社で作る必要があります。</p><p>日本のロームは、すでに浜松で、150VのGaNを作る体制を整えています。さらに、TSMCから650VのGaNの製造技術を移し、2027年中に、自社で生産できる体制を整えることを目指しています。需要が急に増えた時は、TSMCのグループの会社VISに、生産を頼む可能性もあると報じられています。</p><p>ここからはNasdaqWhyの見方です。TSMCがやめる一方で、英諾賽科は、直径8インチのウエハーを使う生産を増やすとしています。作る量で中国の会社が先に進めば、値段の競争は厳しくなる可能性があります。ロームのように、GaNとSiCの両方を手がける会社には、電源全体をまとめて提案できる強みがあります。部品1つの値段ではなく、電源全体の小ささと効率で選ばれるかが、分かれ目になりそうです。</p><p>もう1つの弱点は、材料です。GaNは、名前のとおりガリウムを使います。第2回で見たように、鉱石などから新しく取り出す低純度のガリウムは、2025年の推計で、中国が世界の99%をつくっています（米地質調査所の資料）。GaNの生産を日本に移しても、材料の調達の問題は残る可能性があります。</p><h2>6．これから見ること</h2><ul><li>NVIDIAの800Vの方式が、2027年に本格的に作られるか</li><li>ロームの浜松で、650VのGaNの生産体制が、2027年中に整うか</li><li>英諾賽科が、黒字になるか。データセンター向けの売上の金額を示すか</li><li>米国の輸入禁止で、英諾賽科の今の製品がどう扱われるか</li><li>TSMCが生産を終えた後、だれが代わりに作るか</li></ul><p>この特集では、次回、SiC（炭化ケイ素）を取り上げる予定です。電気の入口で使う、もう1つの材料です。</p><p>この記事は12月27日時点の情報です。情報提供のみを目的としています。投資の判断はご自身でお願いします。</p>
+<p>次回の「次世代の半導体材料」は、SiC（炭化ケイ素）を取り上げる予定です。</p>
+
+<h2>出典</h2><ul class="lead"><li><a href="https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/" target="_blank" rel="noopener">NVIDIA：次世代のAIデータセンターの800Vの電源（2025年5月20日、英語）</a></li><li><a href="https://blogs.nvidia.com/blog/800-vdc-power-architecture-ai-factory/" target="_blank" rel="noopener">NVIDIA：800Vの電源の構成と、電源のラック（2026年8月11日、英語）</a></li><li><a href="https://fscdn.rohm.com/jp/products/databook/white_paper/common/800vdc_architecture_solution_for_ai_server_wp-j.pdf" target="_blank" rel="noopener">ローム：AIサーバー向け800VDC構成ソリューション（技術資料）</a></li><li><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800446_c.pdf" target="_blank" rel="noopener">英諾賽科：2026年中間報告書（中国語）</a></li><li><a href="https://www.usitc.gov/system/files/secretary/fed_reg_notices/337/337_1414_notice05072026sgl.pdf" target="_blank" rel="noopener">米国際貿易委員会（ITC）：最終決定の通知 337-TA-1414（2026年5月7日、英語）</a></li><li><a href="https://www.innoscience.com/news/press-releases/10636" target="_blank" rel="noopener">英諾賽科：ITCの最終決定についての発表（2026年5月8日、英語）</a></li><li><a href="https://www.infineon.com/press-release/2026/ifxpr202607-118" target="_blank" rel="noopener">インフィニオン：ITCの決定の維持についての発表（2026年7月7日、英語）</a></li><li><a href="https://www.infineon.com/press-release/2026/infpr202610-012" target="_blank" rel="noopener">インフィニオン：NVIDIAとの協力の発表（2026年10月21日、英語）</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1821769/000182176926000007/nvts-20251231.htm" target="_blank" rel="noopener">ナビタス：2025年の年次報告書（TSMCのGaNの生産終了、英語）</a></li><li><a href="https://www.rohm.co.jp/news-detail?defaultGroupId=false&amp;news-title=2026-02-26_news_gan" target="_blank" rel="noopener">ローム：GaNの一貫生産体制についての発表（2026年2月26日）</a></li><li><a href="https://newswitch.jp/p/48316" target="_blank" rel="noopener">ニュースイッチ（日刊工業新聞）：ロームのGaNの自社生産（2026年2月10日）</a></li><li><a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf" target="_blank" rel="noopener">米地質調査所（USGS）：鉱物の統計 2026年版（英語）</a></li></ul>
+<div class="notice">※情報提供のみ。投資判断はご自身でお願いします。※Nasdaq Whyは独立した情報メディアです。Nasdaq, Inc.およびその関連会社とは関係ありません。</div>
+</article>
+<!--seo-related--><section class="related"><h2>関連記事</h2><ul><li><a href="/feature/ai-power-01/">なぜ水力発電大国ノルウェーまでデータセンターを制限するのか？ 世界で始まったAI電力争奪戦（AIインフラの限界1）</a></li><li><a href="/feature/ai-power-02/">電力不足だけではない――AIデータセンターが電力網を揺るがす理由（AIインフラの限界2）</a></li><li><a href="/feature/ai-bb-02/">AIデータセンターは本当に儲かるのか？──54億ドルの新契約から読み解くApplied Digitalのビジネスモデル（AI産業のビルディングブロック2）</a></li></ul></section><!--/seo-related-->
+<div class="nav"><a href="../../">← 記事の一覧へ</a></div>
+
+</div></main>
+<footer><div class="wrap">
+<p>※情報提供のみ。投資判断はご自身でお願いします。※Nasdaq Whyは独立した情報メディアです。Nasdaq, Inc.およびその関連会社とは関係ありません。</p>
+<p>数値は無料の公開データ（Yahoo Finance）から自動で取得しています。正確さには注意していますが、誤りや遅れを含む場合があります。</p>
+<p class="links"><a href="../../about/">このサイトについて</a>　<a href="../../privacy/">プライバシーポリシー</a>　<a href="../../contact/">お問い合わせ</a></p>
+<p>&copy; 2026 NasdaqWhy</p>
+</div></footer>
+</body>
+</html>
